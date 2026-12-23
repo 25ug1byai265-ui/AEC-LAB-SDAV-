@@ -2,7 +2,7 @@
 
 Statistical Data Analysis & Visualization (SDAV) Open-Ended Programs and datasets.
 
-## Folder Structure
+Structure
 
 - `OE1_Spam_Detection/OE1_Spam_Detection.ipynb` — Naive Bayes & Spam Classification
 - `OE2_Manufacturing_Quality_Control/OE2_Manufacturing_Quality_Control.ipynb` — Poisson/Normal Distributions & SECOM Analysis
